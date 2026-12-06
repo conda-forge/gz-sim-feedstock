@@ -64,12 +64,10 @@ outputs:
         - libgz-plugin3
         - libgz-transport14
         - libgz-msgs11
-        # 9.7.0 uses SystemPaths::ClearFindFileCallbacks, new in gz-common 6.3.0
-        - libgz-common6 >=6.3.0
+        - libgz-common6
         - libgz-fuel-tools10
         - libgz-gui9
-        # 9.7.0 uses CategoryFilterMaskFeature and SetGravityEnabled, new in gz-physics 8.4.0
-        - libgz-physics8 >=8.4.0
+        - libgz-physics8
         - libgz-sensors9
         - libgz-rendering9
         - libgz-utils3
