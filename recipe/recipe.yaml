@@ -3,7 +3,7 @@ schema_version: 1
 context:
   component_name: sim
   repo_name: ${{ "gz-" ~ component_name }}
-  version: 8.10.0
+  version: 8.16.0
   major_version: "8"
   name: ${{ repo_name ~ major_version }}
   component_version: ${{ component_name ~ major_version }}
@@ -16,7 +16,7 @@ recipe:
 
 source:
   - url: https://github.com/gazebosim/${{ repo_name }}/archive/refs/tags/${{ repo_name }}${{ major_version }}_${{ version }}.tar.gz
-    sha256: 54e2f285df84c63f11fcb9875d8b570c621237242c5a17aa116b131d0b2262f8
+    sha256: 7f300cf1c3b50e06d8a87f88a5629dbcc04cadc94ec0a21f4b2b7fe4c31de278
     patches:
       - standalone_bindings.patch
       - support_protobuf_crosscompilation.patch
@@ -27,7 +27,7 @@ source:
       - macos_single_gz_sim_command.patch
 
 build:
-  number: 7
+  number: 0
 
 outputs:
   - package:
@@ -67,8 +67,8 @@ outputs:
         - libgz-common5
         - libgz-fuel-tools9
         - libgz-gui8
-        - libgz-physics7 >=7.3.0
-        - libgz-sensors8
+        - libgz-physics7 >=7.9.0
+        - libgz-sensors8 >=8.4.0
         - libgz-rendering8 >=8.2.0
         - libgz-utils2
         - libgz-math7
