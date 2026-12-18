@@ -9,7 +9,7 @@ Signed-off-by: Silvio Traversaro <silvio@traversaro.it>
  1 file changed, 4 insertions(+)
 
 diff --git a/src/CMakeLists.txt b/src/CMakeLists.txt
-index 6e666dafc9..0aad6089e1 100644
+index f9b4d60..d63d411 100644
 --- a/src/CMakeLists.txt
 +++ b/src/CMakeLists.txt
 @@ -10,6 +10,10 @@ get_target_property(msgs_desc_file
@@ -21,5 +21,5 @@ index 6e666dafc9..0aad6089e1 100644
 +  PROTOC_EXEC
 +    ${gz-msgs11_PROTOC_EXECUTABLE}
    MSGS_GEN_SCRIPT
-     ${gz-msgs10_PROTO_GENERATOR_SCRIPT}
+     ${gz-msgs11_PROTO_GENERATOR_SCRIPT}
    FACTORY_GEN_SCRIPT
