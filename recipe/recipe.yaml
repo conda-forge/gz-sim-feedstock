@@ -3,7 +3,7 @@ schema_version: 1
 context:
   component_name: sim
   repo_name: ${{ "gz-" ~ component_name }}
-  version: "10.7.0"
+  version: "10.8.0"
   major_version: "10"
   name: ${{ repo_name }}
   component_version: ${{ component_name ~ major_version }}
@@ -16,13 +16,13 @@ recipe:
 
 source:
   - url: https://github.com/gazebosim/${{ repo_name }}/archive/refs/tags/${{ repo_name }}${{ major_version }}_${{ version }}.tar.gz
-    sha256: be602fea790ca952fadacaee383d5a4a7b98a50258affd71ea3d22e97b77978c
+    sha256: b7b828139e46dd4f589466f57cab4fe32531bdde0dd97a390605084dfa6fb015
     patches:
       - standalone_bindings.patch
       - support_protobuf_crosscompilation.patch
 
 build:
-  number: 5
+  number: 0
 
 outputs:
   - package:
